@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: grid;
+    grid-template-rows: 30% auto 20%;
+}
+header{
+    grid-row: 1/1;
+    display: grid;
+    grid-template-rows: 30% auto 20%;
+    background-color: rgb(177, 2, 2);
+}
+main{
+    grid-row: 2/2;
+}
+footer{
+    grid-row: 3/3;
+}
+
